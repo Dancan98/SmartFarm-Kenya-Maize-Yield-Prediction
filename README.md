@@ -54,7 +54,7 @@ The models are evaluated using:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/SmartFarm-Kenya-Maize-Yield-Prediction.git
+git clone https://github.com/Dancan98/SmartFarm-Kenya-Maize-Yield-Prediction.git
 ```
 
 Install dependencies:
@@ -93,7 +93,7 @@ This project contributes to **United Nations Sustainable Development Goal 2: Zer
 
 ## Author
 
-Add your name and academic institution here.
+Khayisie Dancan Mulupi.
 
 ## License
 
