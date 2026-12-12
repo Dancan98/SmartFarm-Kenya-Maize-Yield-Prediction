@@ -50,11 +50,15 @@ Ridge: standardized predictors, alpha=1.0. Random Forest: 300 trees, random_stat
 
 ## Reproduced metrics
 
-Model  MAE_t_ha  RMSE_t_ha        R2
+**Model                 MAE_t_ha  RMSE_t_ha        R2**
+
 Baseline (2022 mean)  0.661276   0.910327 -0.205737
-Linear Regression  0.566468   0.766100  0.146057
-Ridge Regression  0.559324   0.763639  0.151534
-Random Forest  0.653239   0.831602 -0.006210
+
+Linear Regression     0.566468   0.766100  0.146057
+
+Ridge Regression      0.559324   0.763639  0.151534
+
+Random Forest         0.653239   0.831602 -0.006210
 
 ## Project Objectives
 1. Analyse historical maize production across Kenya.
