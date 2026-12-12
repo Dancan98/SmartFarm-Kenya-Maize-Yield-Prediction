@@ -49,15 +49,12 @@ Production and harvested area are excluded to avoid target leakage in pre-harves
 Ridge: standardized predictors, alpha=1.0. Random Forest: 300 trees, random_state=42, min_samples_leaf=2.
 
 ## Reproduced metrics
-               Model  MAE_t_ha  RMSE_t_ha        R2
+
+Model  MAE_t_ha  RMSE_t_ha        R2
 Baseline (2022 mean)  0.661276   0.910327 -0.205737
-   Linear Regression  0.566468   0.766100  0.146057
-    Ridge Regression  0.559324   0.763639  0.151534
-       Random Forest  0.653239   0.831602 -0.006210
-
-## Interpretation and limitations
-Ridge Regression is the strongest model in this run. Its R² is 0.152, indicating modest explanatory performance. The dataset spans only two years, with a small temporal training and test sample. Fertilizer consumption is national-level and repeated across counties; temperature is represented by a point per county. Soil, crop variety, planting dates, irrigation, pests and management factors are not included. This is an exploratory experiment, not proof of operational forecasting reliability.
-
+Linear Regression  0.566468   0.766100  0.146057
+Ridge Regression  0.559324   0.763639  0.151534
+Random Forest  0.653239   0.831602 -0.006210
 
 ## Project Objectives
 1. Analyse historical maize production across Kenya.
@@ -84,25 +81,18 @@ git clone https://github.com/Dancan98/SmartFarm-Kenya-Maize-Yield-Prediction.git
 Install dependencies:
 
 ```bash
-`python -m pip install pandas numpy matplotlib scikit-learn`
+python -m pip install pandas numpy matplotlib scikit-learn
 ```
 
-Run the project using Python:  `python smartfarm_train.py --data smartfarm_final_dataset_2022_2023.csv --outdir smartfarm_outputs`
+Run the project using Python:  
 
 
 ```bash
-Python
+python smartfarm_train.py --data smartfarm_final_dataset_2022_2023.csv --outdir smartfarm_outputs
 ```
 
-## Data Quality and Limitations
-
-The research period is 2010–2024. However, complete county-level production observations for every county and year must be verified against the original official records.
-
-NASA POWER weather indicators are geographically derived estimates. National fertilizer consumption is a national indicator and should not be interpreted as county-level fertilizer application.
-
-Missing observations must be documented rather than replaced with fabricated values.
-
-Model performance should be reported only after successful training and testing on verified observations.
+## Interpretation and limitations
+Ridge Regression is the strongest model in this run. Its R² is 0.152, indicating modest explanatory performance. The dataset spans only two years, with a small temporal training and test sample. Fertilizer consumption is national-level and repeated across counties; temperature is represented by a point per county. Soil, crop variety, planting dates, irrigation, pests and management factors are not included. This is an exploratory experiment, not proof of operational forecasting reliability.
 
 ## Expected Outcomes
 The script creates model metrics, county-level 2023 predictions and evaluation charts.
