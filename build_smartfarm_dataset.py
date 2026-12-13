@@ -1,36 +1,4 @@
-"""
-SmartFarm Kenya: build a county-year dataset for the supplied maize records.
 
-Required files in the same folder as this script:
-  - maize_production.csv.csv
-  - kenya-rainfall-by-admin-monthly-series.csv
-
-Optional file:
-  - kenya-climate-heat-indices-by-admin.csv
-    (saved as a separate climate-normal reference table; it is NOT treated as
-    2022/2023 annual temperature observations).
-
-Downloads:
-  - Annual county rainfall: sum of 12 monthly CHIRPS county estimates.
-  - County interior representative points: geoBoundaries Kenya ADM1 GeoJSON.
-  - Annual temperature: NASA POWER daily T2M at each representative point.
-  - National fertilizer indicator: World Bank AG.CON.FERT.ZS.
-
-Install:
-  python -m pip install pandas requests shapely
-
-Run from the project folder:
-  python build_smartfarm_dataset_fixed.py
-
-Important limitations:
-  - CHIRPS county rainfall is a gridded estimate, not a rain-gauge reading.
-  - NASA POWER temperature is sampled at one representative point per county,
-    not an area-weighted county average.
-  - Fertilizer is a NATIONAL indicator and is repeated across counties for a
-    given year. It is not county-level fertilizer use.
-  - Do not use actual production or harvested area as predictors for a
-    pre-harvest yield prediction; that would cause target leakage.
-"""
 
 from pathlib import Path
 import os
