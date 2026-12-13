@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-SmartFarm Kenya is a machine learning research project designed to predict maize crop yields across Kenya's 47 counties using agricultural and climatic indicators.
+SmartFarm Kenya is a machine learning research project designed to predict maize crop yields across Kenya's 32 counties using agricultural and climatic indicators.
 
 The project investigates how rainfall, temperature, fertilizer consumption and historical agricultural production data can support crop yield prediction and sustainable agricultural planning.
 
@@ -12,7 +12,7 @@ The project investigates how rainfall, temperature, fertilizer consumption and h
 2022–2023
 
 ## Geographic Coverage
-All 47 counties of Kenya.
+All 32 counties of Kenya.
 
 ## Machine Learning Algorithms
 - Linear Regression
@@ -48,18 +48,6 @@ Target: `yield_tonnes_per_ha`. Predictors: `rainfall_mm, mean_temperature_c, fer
 Production and harvested area are excluded to avoid target leakage in pre-harvest prediction.
 Ridge: standardized predictors, alpha=1.0. Random Forest: 300 trees, random_state=42, min_samples_leaf=2.
 
-## Reproduced metrics
-
-**Model                 MAE_t_ha  RMSE_t_ha        R2**
-
-Baseline (2022 mean)  0.661276   0.910327 -0.205737
-
-Linear Regression     0.566468   0.766100  0.146057
-
-Ridge Regression      0.559324   0.763639  0.151534
-
-Random Forest         0.653239   0.831602 -0.006210
-
 ## Project Objectives
 1. Analyse historical maize production across Kenya.
 2. Investigate the relationship between climatic conditions and maize yields.
@@ -85,14 +73,14 @@ git clone https://github.com/Dancan98/SmartFarm-Kenya-Maize-Yield-Prediction.git
 Install dependencies:
 
 ```bash
-python -m pip install pandas numpy matplotlib scikit-learn
+pip install pandas requests
 ```
 
 Run the project using Python:  
 
 
 ```bash
-python smartfarm_train.py --data smartfarm_final_dataset_2022_2023.csv --outdir smartfarm_outputs
+python build_smartfarm_dataset.py
 ```
 
 ## Interpretation and limitations
