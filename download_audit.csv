@@ -1,0 +1,14 @@
+column,missing_values,data_type
+county,0,str
+year,0,int64
+area_harvested_ha,0,int64
+production_tonnes,0,int64
+yield_tonnes_per_ha,0,float64
+rainfall_mm,0,float64
+mean_temperature_c,0,float64
+valid_daily_values,0,int64
+latitude,0,float64
+longitude,0,float64
+temperature_method,0,str
+fertilizer_consumption_kg_per_ha_arable_land,0,float64
+fertilizer_geographic_level,0,str

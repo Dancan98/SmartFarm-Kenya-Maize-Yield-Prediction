@@ -1,0 +1,95 @@
+county,county_key,year,rainfall_mm
+Baringo,baringo,2022,862.4
+Baringo,baringo,2023,902.74
+Bomet,bomet,2022,2569.34
+Bomet,bomet,2023,2038.7799999999997
+Bungoma,bungoma,2022,2073.36
+Bungoma,bungoma,2023,1925.2499999999998
+Busia,busia,2022,1875.3
+Busia,busia,2023,2102.07
+Elgeyo-Marakwet,elgeyo-marakwet,2022,1279.62
+Elgeyo-Marakwet,elgeyo-marakwet,2023,1233.4799999999998
+Embu,embu,2022,811.3
+Embu,embu,2023,1499.6200000000001
+Garissa,garissa,2022,345.28999999999996
+Garissa,garissa,2023,887.54
+Homa Bay,homa bay,2022,1916.8399999999997
+Homa Bay,homa bay,2023,1915.99
+Isiolo,isiolo,2022,290.68
+Isiolo,isiolo,2023,790.1700000000001
+Kajiado,kajiado,2022,556.31
+Kajiado,kajiado,2023,650.63
+Kakamega,kakamega,2022,2397.0
+Kakamega,kakamega,2023,2375.4799999999996
+Kericho,kericho,2022,2297.67
+Kericho,kericho,2023,1810.22
+Kiambu,kiambu,2022,991.7200000000001
+Kiambu,kiambu,2023,1165.45
+Kilifi,kilifi,2022,599.77
+Kilifi,kilifi,2023,1444.31
+Kirinyaga,kirinyaga,2022,1153.45
+Kirinyaga,kirinyaga,2023,1820.5899999999997
+Kisii,kisii,2022,2469.1699999999996
+Kisii,kisii,2023,2371.5099999999998
+Kisumu,kisumu,2022,2051.83
+Kisumu,kisumu,2023,1924.57
+Kitui,kitui,2022,513.4
+Kitui,kitui,2023,1055.27
+Kwale,kwale,2022,743.0999999999999
+Kwale,kwale,2023,1588.87
+Laikipia,laikipia,2022,561.69
+Laikipia,laikipia,2023,729.2900000000001
+Lamu,lamu,2022,998.1800000000001
+Lamu,lamu,2023,1881.58
+Machakos,machakos,2022,670.55
+Machakos,machakos,2023,905.3100000000001
+Makueni,makueni,2022,593.26
+Makueni,makueni,2023,989.38
+Mandera,mandera,2022,215.35
+Mandera,mandera,2023,859.5799999999999
+Marsabit,marsabit,2022,286.15
+Marsabit,marsabit,2023,814.18
+Meru,meru,2022,1100.3200000000002
+Meru,meru,2023,2317.1299999999997
+Migori,migori,2022,1903.3600000000001
+Migori,migori,2023,1849.4099999999999
+Mombasa,mombasa,2022,924.3899999999999
+Mombasa,mombasa,2023,2182.8700000000003
+Murang'a,murang'a,2022,1312.8799999999999
+Murang'a,murang'a,2023,1736.06
+Nairobi,nairobi,2022,707.11
+Nairobi,nairobi,2023,746.5600000000001
+Nakuru,nakuru,2022,1260.5800000000002
+Nakuru,nakuru,2023,1028.16
+Nandi,nandi,2022,2338.2799999999997
+Nandi,nandi,2023,2114.03
+Narok,narok,2022,1419.85
+Narok,narok,2023,1132.56
+Nyamira,nyamira,2022,2826.31
+Nyamira,nyamira,2023,2501.0400000000004
+Nyandarua,nyandarua,2022,1093.8299999999997
+Nyandarua,nyandarua,2023,982.2199999999999
+Nyeri,nyeri,2022,1131.7000000000003
+Nyeri,nyeri,2023,1360.79
+Samburu,samburu,2022,493.21000000000004
+Samburu,samburu,2023,947.2900000000001
+Siaya,siaya,2022,1715.8200000000002
+Siaya,siaya,2023,1825.2799999999997
+Taita Taveta,taita taveta,2022,506.5
+Taita Taveta,taita taveta,2023,903.6300000000001
+Tana River,tana river,2022,326.50999999999993
+Tana River,tana river,2023,987.28
+Tharaka,tharaka,2022,961.0999999999999
+Tharaka,tharaka,2023,2007.8799999999999
+Trans Nzoia,trans nzoia,2022,1512.1800000000003
+Trans Nzoia,trans nzoia,2023,1271.65
+Turkana,turkana,2022,272.71
+Turkana,turkana,2023,447.40999999999997
+Uasin Gishu,uasin gishu,2022,1491.84
+Uasin Gishu,uasin gishu,2023,1252.5700000000002
+Vihiga,vihiga,2022,2646.28
+Vihiga,vihiga,2023,2783.0499999999997
+Wajir,wajir,2022,225.93
+Wajir,wajir,2023,830.8199999999999
+West Pokot,west pokot,2022,756.8799999999999
+West Pokot,west pokot,2023,806.59
